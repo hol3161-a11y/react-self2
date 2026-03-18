@@ -1,0 +1,76 @@
+.bg{
+    background-color: rgb(0, 0, 0);
+    width: 85%;
+    height: 100%;
+    border-radius: 20px;
+    margin: 100px auto;
+    padding: 70px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0 0;
+}
+
+header span{
+    display: flex;
+    align-items: center;
+    
+}
+
+p{
+    font-size: 16px;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+#app {
+  height: 100%;
+}
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(90deg,rgba(132, 201, 251, 1) 0%, rgba(0, 0, 209, 1) 100%);
+  font-family:
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+  height: 300px;
+  padding: 100px 0 0;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  padding-bottom: 100px;
+}
+
+
+

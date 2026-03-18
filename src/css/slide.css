@@ -1,0 +1,28 @@
+.box {
+    position: relative;
+    overflow: hidden;
+}
+
+.box div {
+    position: absolute;
+    width: 100%;
+    bottom: 100px;
+    left: 0;
+    background-color: hsla(278, 95%, 24%, 0.5);
+    transition: 0.5s;
+    padding: 15px;
+    height: 70px;
+}
+
+.box p{
+    margin: 5px 0;
+}
+
+.box span{
+    font-size: 11px;
+}
+
+.box img{
+    width: 100%;
+}
+

@@ -1,0 +1,66 @@
+.signup{
+    padding: 70px;
+}
+
+h2{
+    font-size: 140px;
+    color: white;
+    padding-bottom: 127px;
+}
+
+.log{
+    width: 1015px;
+    height: 923px;
+    border: 1px solid rgb(255, 255, 255);
+    margin: 0 auto;
+    padding: 210px;
+}
+
+
+.container{
+    margin: 100px auto;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+}
+
+.text Input{
+    border-bottom: 1px solid white;
+    color: white;
+    
+}
+.MuiInputBase-root{
+    margin-bottom: 71px;
+}
+button{
+    background: #1F485B;
+    width: 100%;
+    padding: 20px 50px;
+    border: 1px solid #1F485B;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+}
+
+.log p{
+    font-size: 24px;
+    color: white;
+    padding-bottom: 150px;
+    font-weight: bold;
+}
+
+.container p{
+    color: white;
+    font-size: 16px;
+    margin: 41px 0;
+}
+
+.container a{
+    color: #1F485B;
+    text-decoration: none;
+}
+
+
